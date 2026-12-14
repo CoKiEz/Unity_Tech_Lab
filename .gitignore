@@ -136,3 +136,36 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ==================================================
+# YooAsset
+# ==================================================
+
+# AssetBundle 构建输出目录
+/Bundles/
+
+# 编辑器运行时的资源缓存目录
+/yoo/
+
+# StreamingAssets 中自动生成的内置资源包
+/[Aa]ssets/StreamingAssets/yoo/
+/[Aa]ssets/StreamingAssets/yoo.meta
+
+
+# ==================================================
+# HybridCLR
+# ==================================================
+
+# 本地 IL2CPP 环境、编译产物及缓存（兼容旧版本）
+/HybridCLRData/
+
+# 自动生成的裁剪保护配置
+/[Aa]ssets/HybridCLR/Generate/link.xml
+/[Aa]ssets/HybridCLR/Generate/link.xml.meta
+
+# 自动生成的 AOT 泛型引用文件
+/[Aa]ssets/HybridCLR/Generate/AOTGenericReferences.cs
+/[Aa]ssets/HybridCLR/Generate/AOTGenericReferences.cs.meta
+
+# 文档屏蔽
+/Docs
