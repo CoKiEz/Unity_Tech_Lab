@@ -1,0 +1,7 @@
+# Unity 的序列化文本按行比较和合并。
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text=auto
+*.meta text eol=lf
+*.cs text eol=lf
+*.md text eol=lf

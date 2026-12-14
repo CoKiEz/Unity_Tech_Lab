@@ -167,5 +167,10 @@ crashlytics-build.properties
 /[Aa]ssets/HybridCLR/Generate/AOTGenericReferences.cs
 /[Aa]ssets/HybridCLR/Generate/AOTGenericReferences.cs.meta
 
-# 文档屏蔽
-/Docs
+# 保留本地规划资料的忽略规则，将项目运行环境说明纳入版本管理。
+/Docs/*
+
+# 屏蔽项目的md文档
+AGENTS.md
+Progress.md
+Roadmap.md
