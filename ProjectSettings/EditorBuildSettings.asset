@@ -8,9 +8,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Launcher.unity
     guid: af446029d2ad6b441ac7b983fffece7a
-  - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 0
     path: Assets/Demos/01_ObjectPool/01_ObjectPool.unity
     guid: b19f8651d5103ef489832e2ee1136c6a

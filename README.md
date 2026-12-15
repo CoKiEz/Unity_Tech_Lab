@@ -9,4 +9,4 @@ A repository of experimental demos using the Unity technology stack
 | 01 | [对象池](Assets/Demos/01_ObjectPool/README.md) | L2，PlayMode 已通过，待用户验收 |
 | 02 | 事件中心 | 待 M0 和 Demo 01 验收通过 |
 
-查看[路线图](Roadmap.md)了解其余模块。每轮验证证据、待决事项及用户反馈记录在[进度](Progress.md)，编辑器和批处理命令见[环境说明](Docs/ENVIRONMENT.md)。
+要复验对象池，在 Unity 的 **Window → General → Test Runner** 打开 **PlayMode**，运行 `LauncherRoundTripRecyclesAndDestroys`。它会从目录进入实验，验证两种模式的回收行为，然后返回目录。

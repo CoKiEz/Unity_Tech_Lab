@@ -3,6 +3,7 @@ using System.Linq;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.SceneManagement;
 
 namespace TechLab.ObjectPool.EditorTools
@@ -38,7 +39,12 @@ namespace TechLab.ObjectPool.EditorTools
             try
             {
                 SceneManager.SetActiveScene(scene);
-                Camera camera = scene.GetRootGameObjects().Select(o => o.GetComponent<Camera>()).First(c => c != null);
+                var roots = scene.GetRootGameObjects();
+                Camera camera = roots.Select(o => o.GetComponent<Camera>()).First(c => c != null);
+                // 批处理没有 Inspector 为默认相机和灯光补齐 URP 组件，需在保存前创建。
+                camera.GetUniversalAdditionalCameraData();
+                foreach (Light light in roots.SelectMany(root => root.GetComponentsInChildren<Light>()))
+                    light.GetUniversalAdditionalLightData();
                 camera.transform.SetPositionAndRotation(new Vector3(0, 0, -10), Quaternion.identity);
                 camera.orthographic = true;
                 camera.orthographicSize = 5.8f;
