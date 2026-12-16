@@ -1,0 +1,4 @@
+{
+    "name": "TechLab.EventBus.PlayModeTests",
+    "optionalUnityReferences": ["TestAssemblies"]
+}

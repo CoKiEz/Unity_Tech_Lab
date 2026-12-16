@@ -11,4 +11,7 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Demos/01_ObjectPool/01_ObjectPool.unity
     guid: b19f8651d5103ef489832e2ee1136c6a
+  - enabled: 0
+    path: Assets/Demos/02_EventBus/02_EventBus.unity
+    guid: 7246c1a505b71094aa2508a1dd6c27b6
   m_configObjects: {}
